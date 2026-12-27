@@ -1,0 +1,19 @@
+<p align="center"><a href="https://geek.partners"><img src="banner.png" alt="Geek Partners" width="100%"></a></p>
+
+**We build small tools for our own work, and share the useful ones with the community.**
+
+If something here saves you an hour, it did its job.
+
+| | How we do it |
+|---|---|
+| 🎯 | **Small on purpose**: one tool, one job, easy to read from start to end |
+| 🔒 | **Private by design**: your files and data stay with you |
+| 🎁 | **Open to everyone**: take it, learn from it, make it your own |
+
+### Join in
+
+Found a bug, or have an idea? Open an issue in the project. Fixes and improvements are welcome.
+
+The first tools are on their way.
+
+<p align="center">Made with care by <a href="https://geek.partners"><b>Geek Partners</b></a> 🐙</p>
