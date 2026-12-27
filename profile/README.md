@@ -10,10 +10,15 @@ If something here saves you an hour, it did its job.
 | 🔒 | **Private by design**: your files and data stay with you |
 | 🎁 | **Open to everyone**: take it, learn from it, make it your own |
 
+### Tools
+
+| | |
+|---|---|
+| [**Shelfy**](https://github.com/Geek-Partners/shelfy) | A small shelf for files in the Mac's menu bar: drag files in, gather them in stacks, drag them out |
+| [**Mirror**](https://github.com/Geek-Partners/mirror) | One click in the Mac's menu bar shows your camera, before a video call |
+
 ### Join in
 
 Found a bug, or have an idea? Open an issue in the project. Fixes and improvements are welcome.
-
-The first tools are on their way.
 
 <p align="center">Made with care by <a href="https://geek.partners"><b>Geek Partners</b></a> 🐙</p>
