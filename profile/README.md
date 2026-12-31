@@ -16,6 +16,8 @@ If something here saves you an hour, it did its job.
 |---|---|
 | [**Shelfy**](https://github.com/Geek-Partners/shelfy) | A small shelf for files in the Mac's menu bar: drag files in, gather them in stacks, drag them out |
 | [**Mirror**](https://github.com/Geek-Partners/mirror) | One click in the Mac's menu bar shows your camera, before a video call |
+| [**Memory Widget**](https://github.com/Geek-Partners/memory-widget) | Widgets for the Mac's desktop: which apps use the most memory, and how your other computers are doing |
+| [**Octopin**](https://github.com/Geek-Partners/octopin) | Review web pages with Claude on one canvas: pin a comment, and Claude fixes the page and answers |
 
 ### Join in
 
